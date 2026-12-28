@@ -36,9 +36,3 @@ the kinds of numbers the agent says (order numbers, amounts, dates, codes).
 - **What to test next**: one voice test that would show the fix worked.
 
 Change only what a finding requires. Never add facts about the business that the maker did not give.
-
-## Where this comes from
-
-Recorded voice tests of a customer care demo agent, November 2026: digits were read as dashes, spaced
-digits as "one zero dollars", and both stopped once the Voice tab asked for numbers in words with
-examples.

@@ -46,4 +46,4 @@ Copilot Studio
 ([Add and manage an uploaded skill](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/skills-add-existing)).
 A review of Voice instructions, a voice test transcript and a request to write
 new Voice instructions each used the skill; a question about adding a knowledge
-source did not. Not tested in Cowork or Scout.
+source did not. A transcript with a long caller turn and a caller email address flagged neither, and still flagged the agent turn that skipped the read-back. Not tested in Cowork or Scout.
