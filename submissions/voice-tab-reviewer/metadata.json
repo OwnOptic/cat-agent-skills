@@ -1,0 +1,13 @@
+{
+  "category": "agent-development",
+  "name": "Voice Tab Reviewer",
+  "description": "Review the Voice instructions of a Copilot Studio phone agent, or a voice test transcript, for what breaks when it is spoken: numbers in digits, links and lists read out, long turns, no read-back. Returns the findings, corrected Voice instructions ready to paste, and the voice test that proves the fix.",
+  "platforms": ["Copilot Studio"],
+  "tags": ["voice", "customer-conversation", "phone", "instructions", "speech", "testing"],
+  "author": "Elliot Margot",
+  "authorUrl": "https://e-margot.ch",
+  "authorGithub": "OwnOptic",
+  "version": "1.0.0",
+  "createdAt": "2026-12-28",
+  "updatedAt": "2026-12-28"
+}
