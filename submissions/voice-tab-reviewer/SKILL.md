@@ -24,8 +24,9 @@ the kinds of numbers the agent says (order numbers, amounts, dates, codes).
    them out.
 3. **Length.** Two or three short sentences per turn at most.
 4. **Read-back.** Numbers the caller gives are confirmed back before the agent acts on them.
-5. **In a transcript:** flag every turn that contains a digit, a URL, an email address, a bullet or
-   numbered list, or more than three sentences.
+5. **In a transcript:** flag every agent turn that contains a digit, a URL, an email address, a
+   bullet or numbered list, or more than three sentences. Caller turns are context, never findings:
+   use them to check that the agent read back the numbers the caller gave (point 4).
 
 ## Answer in this shape
 
